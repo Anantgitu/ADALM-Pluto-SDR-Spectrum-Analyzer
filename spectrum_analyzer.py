@@ -19,6 +19,7 @@ class DraggableTextItem(pg.TextItem):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
         self.setAcceptHoverEvents(True)
+        
         self.dragging = False
         self.initial_pos = None
         self.hover = False
